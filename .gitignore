@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/check.csv
+.venv/
+venv/
